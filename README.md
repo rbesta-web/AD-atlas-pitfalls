@@ -1,5 +1,7 @@
 # AD atlas pitfalls
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25196724.svg)](https://doi.org/10.5281/zenodo.25196724)
+
 Code for *Shared donors, transcript spillover and RNA yield can mislead analyses of multiregion and
 spatial Alzheimer's disease atlases* (Besta, 2026), and the `adpitfalls` Python package.
 
