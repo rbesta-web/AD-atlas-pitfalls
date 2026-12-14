@@ -1,0 +1,42 @@
+# Analysis parameters, taken from the protocol (docs/PROTOCOL.md).
+seed: 20261211
+n_jobs: 8
+
+stage0:
+  counts_per: 1000
+  log1p: true
+  min_cells_per_subclass: 5000
+  min_donors_per_subclass: 20
+  exclude_donors: ['H21.33.001']        # dementia donor; re-included in robustness checks
+
+stage1:
+  radii_um: [15, 30, 50]
+  far_um: 100
+  depth_context_um: 100
+
+stage2:
+  target: CPS
+  pseudocell_size: 30
+  pseudocell_draws: 50
+  model: elastic_net                     # sensitivity: lightgbm
+  min_spearman: 0.5
+  n_shuffles: 200
+
+stage3:
+  depth_spline_df: 4
+  n_permutations: 1000
+  permute_if_fdr_below: 0.1
+  distance_bin_um: 5
+  distance_max_um: 100
+  fdr_method: bh
+  spillover_top_markers: 10
+
+stage4:
+  neighbour_radius_um: 50
+  cv_folds: 5
+  spatial_block_um: 200
+  model: ridge
+
+robustness:
+  pseudocell_sizes: [10, 30, 100]
+  radius_shift_um: 5

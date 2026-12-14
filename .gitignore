@@ -1,0 +1,24 @@
+﻿__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+*.h5ad
+*.parquet
+*.zarr/
+*.npz
+*.npy
+*.log
+
+# Local data location (copy config/paths.example.yaml to config/paths.yaml)
+config/paths.yaml
+
+# Outputs, working notes and the unpublished manuscript stay local
+results/
+manuscript/
+figures/*.png
+figures/*.pdf
+STATUS.md
+docs/
+notebooks/
+/make_overview.py

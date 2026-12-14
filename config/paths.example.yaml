@@ -1,0 +1,17 @@
+# Copy this file to config/paths.yaml and set data_root to the folder that holds the downloaded data.
+data_root: 'C:\path\to\AD-data'
+
+# Relative to data_root
+raw_h5ad: 'data\raw\SEAAD_MTG_MERFISH.2024-12-11.h5ad'
+prepared_dir: 'data\processed'
+results_dir: 'data\results\progression_clocks'
+stage_dirs:
+  stage0: 'data\results\progression_clocks\stage0'
+  stage1: 'data\results\progression_clocks\stage1'
+  stage2: 'data\results\progression_clocks\stage2'
+  stage3: 'data\results\progression_clocks\stage3'
+  stage4: 'data\results\progression_clocks\stage4'
+external_dir: 'data\external'
+
+# Small summary tables and figures are written inside the repository
+local_results: 'results'
