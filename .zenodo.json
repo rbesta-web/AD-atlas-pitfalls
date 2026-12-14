@@ -1,0 +1,14 @@
+{
+  "title": "AD-atlas-pitfalls: code and the adpitfalls package for shared-donor, spillover and RNA-yield checks in Alzheimer's atlases",
+  "description": "Analysis code, figure code and the adpitfalls Python package for 'Shared donors, transcript spillover and RNA yield can mislead analyses of multiregion and spatial Alzheimer's disease atlases' (Besta, 2026).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Besta, Ram Sumedh",
+      "affiliation": "Independent researcher",
+      "orcid": "0009-0001-4448-5789"
+    }
+  ],
+  "keywords": ["Alzheimer's disease", "SEA-AD", "single-cell", "spatial transcriptomics", "MERFISH", "pseudoreplication", "meta-analysis"]
+}
